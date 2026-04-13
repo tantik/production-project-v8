@@ -1,0 +1,15 @@
+{
+  "name": "production-project-v8",
+  "version": "8.0.0",
+  "description": "Manual-first AI sales workflow for Japan beauty businesses",
+  "type": "module",
+  "scripts": {
+    "init": "node scripts/init.js",
+    "env:check": "node scripts/env-check.js",
+    "start": "node index.js",
+    "capture:tokyo": "node scripts/capture-tokyo.js",
+    "server": "node server.js",
+    "export:manual": "node scripts/export-manual-csv.js",
+    "seed:demo": "node scripts/seed-demo.js"
+  }
+}
